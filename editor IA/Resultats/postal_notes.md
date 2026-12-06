@@ -2,6 +2,7 @@
 
 - **v1_talls**: pauses tallades (2:03 → 1:53).
 - **v2_editat**: v1 + subtítols grocs + efectes. Vertical, sense zoom.
+- **v3_editat**: subtítols resincronitzats paraula per paraula (sense repeticions) + so a cada efecte (paper per a les notes, notificació per als missatges, 'enviar' per a la nota de veu).
 
 ## Efectes afegits (temps del vídeo editat)
 | Temps | Efecte |

@@ -16,6 +16,8 @@ Indicada per la Núria el 06/12/2026:
   - Text escrit a mà.
   - Missatges de mòbil (com un xat entre dos mòbils).
   - Fer-los servir només per remarcar les idees clau, no a tot arreu.
+  - **Cada efecte ha d'anar acompanyat d'un so** (afegit el 06/12/2026).
+- **Subtítols sincronitzats** amb el que diu, paraula per paraula, sense repeticions.
 
 > Nota: de moment només s'ha pogut llegir el text de cada reel (autor, descripció, xifres),
 > no el vídeo en si. Els detalls visuals (ritme, subtítols, colors, música) s'han de completar
