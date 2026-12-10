@@ -47,6 +47,17 @@ Indicada per la Núria el 06/12/2026:
 - Tipus: llista d'efectes / tutorial de creació de contingut amb IA.
 - Dades (04/12/2026): ~36.000 reproduccions, ~2.700 comentaris.
 
+## 5. @geroparrado — Subtítols virals #2: la recepta verda (idea de SUBTÍTOLS)
+- Enllaç: https://www.instagram.com/reel/Dgpqos0igYx/
+- Guardat per la Núria el 10/12/2026 com a idea de subtítols per quan editem vídeos.
+- Dades (07/12/2026): ~35.000 reproduccions, ~855 m'agrada.
+- Com són els subtítols:
+  - **Lletra:** la paraula important molt gran, en una lletra gruixuda i arrodonida, sense serifa i amb les lletres molt juntes (tipus Zabal). La resta petita i fina (tipus Inter Tight), a dalt a l'esquerra de la paraula gran. La posició va canviant segons l'espai lliure i les línies queden gairebé enganxades.
+  - **Color:** la paraula gran d'un sol color pla, tret de la roba de la persona o de la marca. La resta en blanc. Si surt el nom, va dins d'una píndola transparent amb una vora fina que entra des del costat.
+  - **Moviment:** cada paraula apareix de cop, una mica desplaçada a la dreta, i s'hi col·loca a poc a poc. La gran fa el mateix, però pujant.
+  - **So:** cada paraula sona amb un "tic" molt curt quan apareix.
+- Per adaptar-ho a la Núria: la paraula gran en groc (guia d'estil) o en un color de la paleta Nogal i mar, i la resta en blanc. Encaixa amb la norma que cada efecte porti so.
+
 ## Patrons comuns (provisional)
 - Format vertical de Reel (9:16).
 - Persona parlant a càmera amb un tema clar des del primer segon.
